@@ -5,3 +5,4 @@ class A:
 obj = A()
 print(obj.x+obj.y.s)
 print(obj)
+print("Hello, World!")
