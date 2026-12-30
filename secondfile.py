@@ -4,3 +4,4 @@ class A:
     s = 20
 obj = A()
 print(obj.x+obj.y.s)
+print(obj)
